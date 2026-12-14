@@ -11,13 +11,13 @@ C:\Program Files\Unity\Hub\Editor\2022.3.62f3\Editor\Unity.exe
 -name
 AssetImportWorker2
 -projectPath
-C:/Users/jlostaoind/Cross-Hunt
+C:/Users/jlostaoind/CROSS-HUNT/Proyecto-Intermodular-Cross-Hunt
 -logFile
 Logs/AssetImportWorker2.log
 -srvPort
-59972
-Successfully changed project path to: C:/Users/jlostaoind/Cross-Hunt
-C:/Users/jlostaoind/Cross-Hunt
+58334
+Successfully changed project path to: C:/Users/jlostaoind/CROSS-HUNT/Proyecto-Intermodular-Cross-Hunt
+C:/Users/jlostaoind/CROSS-HUNT/Proyecto-Intermodular-Cross-Hunt
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
     "memorysetup-bucket-allocator-granularity=16"
     "memorysetup-bucket-allocator-bucket-count=8"
@@ -49,21 +49,21 @@ C:/Users/jlostaoind/Cross-Hunt
     "memorysetup-temp-allocator-size-cloud-worker=32768"
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gfx=262144"
-Player connection [18612]  Target information:
+Player connection [21428]  Target information:
 
-Player connection [18612]  * "[IP] 172.20.17.113 [Port] 0 [Flags] 2 [Guid] 2355285971 [EditorId] 2355285971 [Version] 1048832 [Id] WindowsEditor(7,3MASANZ-A17E13) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [21428]  * "[IP] 172.20.17.113 [Port] 0 [Flags] 2 [Guid] 120116492 [EditorId] 120116492 [Version] 1048832 [Id] WindowsEditor(7,3MASANZ-A17E13) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [18612]  * "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 2355285971 [EditorId] 2355285971 [Version] 1048832 [Id] WindowsEditor(7,3MASANZ-A17E13) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [21428]  * "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 120116492 [EditorId] 120116492 [Version] 1048832 [Id] WindowsEditor(7,3MASANZ-A17E13) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [18612] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [18612] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [21428] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [21428] Host joined alternative multi-casting on [225.0.0.222:34997]...
 Input System module state changed to: Initialized.
 [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
-Refreshing native plugins compatible for Editor in 15.88 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 17.81 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 2022.3.62f3 (96770f904ca7)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/Resources/UnitySubsystems
-[Subsystems] Discovering subsystems at path C:/Users/jlostaoind/Cross-Hunt/Assets
+[Subsystems] Discovering subsystems at path C:/Users/jlostaoind/CROSS-HUNT/Proyecto-Intermodular-Cross-Hunt/Assets
 GfxDevice: creating device client; threaded=0; jobified=0
 Direct3D:
     Version:  Direct3D 11.0 [level 11.1]
@@ -75,44 +75,44 @@ Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56444
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56424
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.004751 seconds.
-- Loaded All Assemblies, in  0.276 seconds
+Registered in 0.005036 seconds.
+- Loaded All Assemblies, in  0.379 seconds
 Native extension for WindowsStandalone target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.217 seconds
-Domain Reload Profiling: 492ms
-	BeginReloadAssembly (87ms)
+- Finished resetting the current domain, in  0.290 seconds
+Domain Reload Profiling: 668ms
+	BeginReloadAssembly (106ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
 		CreateAndSetChildDomain (1ms)
-	RebuildCommonClasses (27ms)
-	RebuildNativeTypeToScriptingClass (8ms)
-	initialDomainReloadingComplete (45ms)
-	LoadAllAssembliesAndSetupDomain (107ms)
-		LoadAssemblies (85ms)
+	RebuildCommonClasses (40ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (57ms)
+	LoadAllAssembliesAndSetupDomain (165ms)
+		LoadAssemblies (104ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (105ms)
-			TypeCache.Refresh (104ms)
-				TypeCache.ScanAssembly (94ms)
+		AnalyzeDomain (163ms)
+			TypeCache.Refresh (161ms)
+				TypeCache.ScanAssembly (148ms)
 			ScanForSourceGeneratedMonoScriptInfo (0ms)
-			ResolveRequiredComponents (0ms)
-	FinalizeReload (218ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (291ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (178ms)
+		SetupLoadedEditorAssemblies (239ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (8ms)
-			SetLoadedEditorAssemblies (7ms)
+			InitializePlatformSupportModulesInManaged (11ms)
+			SetLoadedEditorAssemblies (8ms)
 			RefreshPlugins (0ms)
 			BeforeProcessingInitializeOnLoad (2ms)
-			ProcessInitializeOnLoadAttributes (122ms)
-			ProcessInitializeOnLoadMethodAttributes (38ms)
+			ProcessInitializeOnLoadAttributes (166ms)
+			ProcessInitializeOnLoadMethodAttributes (53ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
@@ -122,50 +122,50 @@ Worker process is ready to serve import requests
 Caller must complete domain reload
 Begin MonoManager ReloadAssembly
 Symbol file LoadedFromMemory is not a mono symbol file
-- Loaded All Assemblies, in  0.722 seconds
+- Loaded All Assemblies, in  0.755 seconds
 Native extension for WindowsStandalone target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.655 seconds
-Domain Reload Profiling: 1374ms
-	BeginReloadAssembly (121ms)
+- Finished resetting the current domain, in  0.684 seconds
+Domain Reload Profiling: 1436ms
+	BeginReloadAssembly (122ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (4ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (19ms)
-	RebuildCommonClasses (35ms)
+		CreateAndSetChildDomain (18ms)
+	RebuildCommonClasses (30ms)
 	RebuildNativeTypeToScriptingClass (9ms)
-	initialDomainReloadingComplete (59ms)
-	LoadAllAssembliesAndSetupDomain (494ms)
-		LoadAssemblies (314ms)
+	initialDomainReloadingComplete (62ms)
+	LoadAllAssembliesAndSetupDomain (528ms)
+		LoadAssemblies (336ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (249ms)
-			TypeCache.Refresh (210ms)
-				TypeCache.ScanAssembly (192ms)
-			ScanForSourceGeneratedMonoScriptInfo (28ms)
-			ResolveRequiredComponents (8ms)
-	FinalizeReload (656ms)
+		AnalyzeDomain (262ms)
+			TypeCache.Refresh (206ms)
+				TypeCache.ScanAssembly (187ms)
+			ScanForSourceGeneratedMonoScriptInfo (46ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (684ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (525ms)
+		SetupLoadedEditorAssemblies (547ms)
 			LogAssemblyErrors (0ms)
 			InitializePlatformSupportModulesInManaged (5ms)
-			SetLoadedEditorAssemblies (3ms)
+			SetLoadedEditorAssemblies (4ms)
 			RefreshPlugins (0ms)
-			BeforeProcessingInitializeOnLoad (77ms)
+			BeforeProcessingInitializeOnLoad (84ms)
 			ProcessInitializeOnLoadAttributes (264ms)
-			ProcessInitializeOnLoadMethodAttributes (162ms)
-			AfterProcessingInitializeOnLoad (10ms)
+			ProcessInitializeOnLoadMethodAttributes (180ms)
+			AfterProcessingInitializeOnLoad (5ms)
 			EditorAssembliesLoaded (4ms)
 		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (9ms)
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
-Refreshing native plugins compatible for Editor in 11.65 ms, found 4 plugins.
+		AwakeInstancesAfterBackupRestoration (6ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.04 seconds
+Refreshing native plugins compatible for Editor in 8.10 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 7244 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 36 unused Assets / (351.8 KB). Loaded Objects now: 7700.
-Memory consumption went from 272.3 MB to 272.0 MB.
-Total: 5.977400 ms (FindLiveObjects: 0.633700 ms CreateObjectMapping: 0.481600 ms MarkObjects: 4.659300 ms  DeleteObjects: 0.201300 ms)
+Unloading 7569 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 36 unused Assets / (354.4 KB). Loaded Objects now: 8025.
+Memory consumption went from 277.9 MB to 277.6 MB.
+Total: 4.909300 ms (FindLiveObjects: 0.399900 ms CreateObjectMapping: 0.236800 ms MarkObjects: 4.120900 ms  DeleteObjects: 0.150900 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
@@ -183,371 +183,72 @@ AssetImportParameters requested are different than current active one (requested
   custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
 ========================================================================
 Received Import Request.
-  Time since last request: 4262.323637 seconds.
-  path: Assets/Settings/URP-Performant-Renderer.asset
-  artifactKey: Guid(707360a9c581a4bd7aa53bfeb1429f71) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
-Start importing Assets/Settings/URP-Performant-Renderer.asset using Guid(707360a9c581a4bd7aa53bfeb1429f71) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
- -> (artifact id: '5a854cf03c1c48dcacfef7370e45f02b') in 0.191951 seconds
+  Time since last request: 6532.612015 seconds.
+  path: Packages/com.unity.render-pipelines.universal/Shaders/FullscreenInvertColors.shadergraph
+  artifactKey: Guid(fb6390f650ca44a5ba3246d8dda47927) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.unity.render-pipelines.universal/Shaders/FullscreenInvertColors.shadergraph using Guid(fb6390f650ca44a5ba3246d8dda47927) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '57ad334ec018485062e9540288e81034') in 0.515281 seconds
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
+Number of asset objects unloaded after import = 22
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000025 seconds.
-  path: Assets/TutorialInfo/Scripts/Editor/ReadmeEditor.cs
-  artifactKey: Guid(476cc7d7cd9874016adc216baab94a0a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
-Start importing Assets/TutorialInfo/Scripts/Editor/ReadmeEditor.cs using Guid(476cc7d7cd9874016adc216baab94a0a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
- -> (artifact id: 'fa5246852f52b06ba2d1af509745705d') in 0.007029 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time since last request: 0.000102 seconds.
-  path: Assets/TutorialInfo/Icons/URP.png
-  artifactKey: Guid(727a75301c3d24613a3ebcec4a24c2c8) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
-Start importing Assets/TutorialInfo/Icons/URP.png using Guid(727a75301c3d24613a3ebcec4a24c2c8) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
- -> (artifact id: '904309b6d5122b4a5038a5cc07a8fc68') in 0.041127 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time since last request: 0.000024 seconds.
-  path: Assets/Settings/URP-Performant.asset
-  artifactKey: Guid(d0e2fc18fe036412f8223b3b3d9ad574) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
-Start importing Assets/Settings/URP-Performant.asset using Guid(d0e2fc18fe036412f8223b3b3d9ad574) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
- -> (artifact id: '24058af68fa39cf2f11e4e86fea13b03') in 0.032405 seconds
+  Time since last request: 1.267965 seconds.
+  path: Packages/com.unity.render-pipelines.universal/Shaders/Nature/SpeedTree8_PBRLit.shadergraph
+  artifactKey: Guid(9920c1f1781549a46ba081a2a15a16ec) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.unity.render-pipelines.universal/Shaders/Nature/SpeedTree8_PBRLit.shadergraph using Guid(9920c1f1781549a46ba081a2a15a16ec) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'd416a15f023a10286ed254125222ae67') in 1.810928 seconds
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 2
 ========================================================================
-Received Import Request.
-  Time since last request: 165.568161 seconds.
-  path: Assets/Resources
-  artifactKey: Guid(96ccef75d1d1fc84d88ebe5e3d6f4428) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
-Start importing Assets/Resources using Guid(96ccef75d1d1fc84d88ebe5e3d6f4428) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
- -> (artifact id: '38de4198d8b69405946a80b892884c4e') in 0.005434 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time since last request: 536.727817 seconds.
-  path: Assets/Scenes
-  artifactKey: Guid(b9b232f8cff08f6498c5bec1629e8aa4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scenes using Guid(b9b232f8cff08f6498c5bec1629e8aa4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
- -> (artifact id: 'e022c89acd566102716f77f6cebd5664') in 0.000796 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Import Request.
-  Time since last request: 1.074546 seconds.
-  path: Assets/Scenes/SampleScene.unity
-  artifactKey: Guid(99c9720ab356a0642a771bea13969a05) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scenes/SampleScene.unity using Guid(99c9720ab356a0642a771bea13969a05) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
- -> (artifact id: '4b68b9603c0bf85852985c520e88c8e0') in 0.000569 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
 Received Prepare
 Caller must complete domain reload
 Begin MonoManager ReloadAssembly
 Symbol file LoadedFromMemory is not a mono symbol file
-- Loaded All Assemblies, in  1.454 seconds
+- Loaded All Assemblies, in  0.543 seconds
 Native extension for WindowsStandalone target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  1.508 seconds
-Domain Reload Profiling: 2959ms
-	BeginReloadAssembly (205ms)
+- Finished resetting the current domain, in  1.356 seconds
+Domain Reload Profiling: 1896ms
+	BeginReloadAssembly (167ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (3ms)
+		DisableScriptedObjects (8ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (56ms)
-	RebuildCommonClasses (88ms)
-	RebuildNativeTypeToScriptingClass (9ms)
-	initialDomainReloadingComplete (49ms)
-	LoadAllAssembliesAndSetupDomain (1100ms)
-		LoadAssemblies (1195ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (22ms)
-			TypeCache.Refresh (9ms)
-				TypeCache.ScanAssembly (0ms)
-			ScanForSourceGeneratedMonoScriptInfo (0ms)
-			ResolveRequiredComponents (10ms)
-	FinalizeReload (1509ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (561ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (7ms)
-			SetLoadedEditorAssemblies (3ms)
-			RefreshPlugins (0ms)
-			BeforeProcessingInitializeOnLoad (86ms)
-			ProcessInitializeOnLoadAttributes (262ms)
-			ProcessInitializeOnLoadMethodAttributes (192ms)
-			AfterProcessingInitializeOnLoad (7ms)
-			EditorAssembliesLoaded (4ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (17ms)
-Refreshing native plugins compatible for Editor in 8.65 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 7090 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 31 unused Assets / (321.1 KB). Loaded Objects now: 7708.
-Memory consumption went from 245.7 MB to 245.4 MB.
-Total: 5.144800 ms (FindLiveObjects: 0.422000 ms CreateObjectMapping: 0.293300 ms MarkObjects: 4.337400 ms  DeleteObjects: 0.091200 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
-  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
-  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
-  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
-  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
-  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
-  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
-  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
-  custom:CustomObjectIndexerAttribute: 72b91833f83ae208fae7752999fa3104 -> 
-  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
-  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
-========================================================================
-Received Prepare
-Caller must complete domain reload
-Begin MonoManager ReloadAssembly
-Symbol file LoadedFromMemory is not a mono symbol file
-- Loaded All Assemblies, in  0.508 seconds
-Native extension for WindowsStandalone target not found
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  1.357 seconds
-Domain Reload Profiling: 1860ms
-	BeginReloadAssembly (140ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (4ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (37ms)
-	RebuildCommonClasses (34ms)
-	RebuildNativeTypeToScriptingClass (9ms)
-	initialDomainReloadingComplete (48ms)
-	LoadAllAssembliesAndSetupDomain (272ms)
-		LoadAssemblies (322ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (16ms)
-			TypeCache.Refresh (6ms)
-				TypeCache.ScanAssembly (0ms)
-			ScanForSourceGeneratedMonoScriptInfo (0ms)
-			ResolveRequiredComponents (8ms)
-	FinalizeReload (1358ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (525ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (5ms)
-			SetLoadedEditorAssemblies (3ms)
-			RefreshPlugins (0ms)
-			BeforeProcessingInitializeOnLoad (84ms)
-			ProcessInitializeOnLoadAttributes (271ms)
-			ProcessInitializeOnLoadMethodAttributes (152ms)
-			AfterProcessingInitializeOnLoad (7ms)
-			EditorAssembliesLoaded (4ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (16ms)
-Refreshing native plugins compatible for Editor in 9.99 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 7090 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 31 unused Assets / (321.2 KB). Loaded Objects now: 7716.
-Memory consumption went from 245.8 MB to 245.4 MB.
-Total: 3.864900 ms (FindLiveObjects: 0.438600 ms CreateObjectMapping: 0.317900 ms MarkObjects: 3.007900 ms  DeleteObjects: 0.099200 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
-  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
-  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
-  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
-  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
-  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
-  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
-  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
-  custom:CustomObjectIndexerAttribute: 72b91833f83ae208fae7752999fa3104 -> 
-  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
-  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
-========================================================================
-Received Prepare
-Caller must complete domain reload
-Begin MonoManager ReloadAssembly
-Symbol file LoadedFromMemory is not a mono symbol file
-- Loaded All Assemblies, in  0.495 seconds
-Native extension for WindowsStandalone target not found
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  1.306 seconds
-Domain Reload Profiling: 1797ms
-	BeginReloadAssembly (132ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (5ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (35ms)
-	RebuildCommonClasses (32ms)
-	RebuildNativeTypeToScriptingClass (9ms)
-	initialDomainReloadingComplete (46ms)
-	LoadAllAssembliesAndSetupDomain (272ms)
-		LoadAssemblies (314ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (23ms)
-			TypeCache.Refresh (9ms)
-				TypeCache.ScanAssembly (0ms)
-			ScanForSourceGeneratedMonoScriptInfo (0ms)
-			ResolveRequiredComponents (12ms)
-	FinalizeReload (1306ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (507ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (5ms)
-			SetLoadedEditorAssemblies (3ms)
-			RefreshPlugins (0ms)
-			BeforeProcessingInitializeOnLoad (78ms)
-			ProcessInitializeOnLoadAttributes (261ms)
-			ProcessInitializeOnLoadMethodAttributes (151ms)
-			AfterProcessingInitializeOnLoad (7ms)
-			EditorAssembliesLoaded (1ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (15ms)
-Refreshing native plugins compatible for Editor in 8.62 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 7090 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 31 unused Assets / (321.2 KB). Loaded Objects now: 7724.
-Memory consumption went from 245.8 MB to 245.4 MB.
-Total: 4.186900 ms (FindLiveObjects: 0.553700 ms CreateObjectMapping: 0.346800 ms MarkObjects: 3.157900 ms  DeleteObjects: 0.127500 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
-  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
-  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
-  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
-  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
-  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
-  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
-  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
-  custom:CustomObjectIndexerAttribute: 72b91833f83ae208fae7752999fa3104 -> 
-  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
-  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
-========================================================================
-Received Prepare
-Caller must complete domain reload
-Begin MonoManager ReloadAssembly
-Symbol file LoadedFromMemory is not a mono symbol file
-- Loaded All Assemblies, in  0.497 seconds
-Native extension for WindowsStandalone target not found
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  1.293 seconds
-Domain Reload Profiling: 1786ms
-	BeginReloadAssembly (140ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (3ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (36ms)
-	RebuildCommonClasses (26ms)
-	RebuildNativeTypeToScriptingClass (9ms)
+		CreateAndSetChildDomain (45ms)
+	RebuildCommonClasses (28ms)
+	RebuildNativeTypeToScriptingClass (10ms)
 	initialDomainReloadingComplete (52ms)
-	LoadAllAssembliesAndSetupDomain (267ms)
-		LoadAssemblies (323ms)
+	LoadAllAssembliesAndSetupDomain (282ms)
+		LoadAssemblies (332ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (17ms)
-			TypeCache.Refresh (7ms)
+		AnalyzeDomain (25ms)
+			TypeCache.Refresh (9ms)
 				TypeCache.ScanAssembly (0ms)
 			ScanForSourceGeneratedMonoScriptInfo (0ms)
-			ResolveRequiredComponents (8ms)
-	FinalizeReload (1293ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (529ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (5ms)
-			SetLoadedEditorAssemblies (3ms)
-			RefreshPlugins (0ms)
-			BeforeProcessingInitializeOnLoad (80ms)
-			ProcessInitializeOnLoadAttributes (279ms)
-			ProcessInitializeOnLoadMethodAttributes (152ms)
-			AfterProcessingInitializeOnLoad (7ms)
-			EditorAssembliesLoaded (3ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (14ms)
-Refreshing native plugins compatible for Editor in 8.49 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 7090 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 31 unused Assets / (321.2 KB). Loaded Objects now: 7732.
-Memory consumption went from 245.8 MB to 245.5 MB.
-Total: 3.834200 ms (FindLiveObjects: 0.449500 ms CreateObjectMapping: 0.254600 ms MarkObjects: 3.044900 ms  DeleteObjects: 0.084000 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
-  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
-  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
-  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
-  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
-  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
-  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
-  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
-  custom:CustomObjectIndexerAttribute: 72b91833f83ae208fae7752999fa3104 -> 
-  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
-  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
-========================================================================
-Received Prepare
-Caller must complete domain reload
-Begin MonoManager ReloadAssembly
-Symbol file LoadedFromMemory is not a mono symbol file
-- Loaded All Assemblies, in  0.465 seconds
-Native extension for WindowsStandalone target not found
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  1.361 seconds
-Domain Reload Profiling: 1824ms
-	BeginReloadAssembly (133ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (3ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (38ms)
-	RebuildCommonClasses (25ms)
-	RebuildNativeTypeToScriptingClass (9ms)
-	initialDomainReloadingComplete (45ms)
-	LoadAllAssembliesAndSetupDomain (250ms)
-		LoadAssemblies (297ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (18ms)
-			TypeCache.Refresh (7ms)
-				TypeCache.ScanAssembly (0ms)
-			ScanForSourceGeneratedMonoScriptInfo (0ms)
-			ResolveRequiredComponents (9ms)
-	FinalizeReload (1362ms)
+			ResolveRequiredComponents (13ms)
+	FinalizeReload (1357ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
 		SetupLoadedEditorAssemblies (555ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (5ms)
+			InitializePlatformSupportModulesInManaged (6ms)
 			SetLoadedEditorAssemblies (3ms)
 			RefreshPlugins (0ms)
-			BeforeProcessingInitializeOnLoad (88ms)
-			ProcessInitializeOnLoadAttributes (282ms)
-			ProcessInitializeOnLoadMethodAttributes (168ms)
+			BeforeProcessingInitializeOnLoad (95ms)
+			ProcessInitializeOnLoadAttributes (273ms)
+			ProcessInitializeOnLoadMethodAttributes (167ms)
 			AfterProcessingInitializeOnLoad (7ms)
 			EditorAssembliesLoaded (3ms)
 		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (16ms)
-Refreshing native plugins compatible for Editor in 8.31 ms, found 4 plugins.
+		AwakeInstancesAfterBackupRestoration (20ms)
+Refreshing native plugins compatible for Editor in 10.54 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 7090 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 31 unused Assets / (321.2 KB). Loaded Objects now: 7740.
-Memory consumption went from 245.8 MB to 245.5 MB.
-Total: 4.205700 ms (FindLiveObjects: 0.475300 ms CreateObjectMapping: 0.262200 ms MarkObjects: 3.299900 ms  DeleteObjects: 0.167100 ms)
+Unloading 7416 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 31 unused Assets / (321.1 KB). Loaded Objects now: 8112.
+Memory consumption went from 252.6 MB to 252.3 MB.
+Total: 3.748400 ms (FindLiveObjects: 0.451700 ms CreateObjectMapping: 0.280100 ms MarkObjects: 2.930000 ms  DeleteObjects: 0.085500 ms)
 
 Prepare: number of updated asset objects reloaded= 0
 AssetImportParameters requested are different than current active one (requested -> active):
@@ -565,240 +266,93 @@ AssetImportParameters requested are different than current active one (requested
   custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
   custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
 ========================================================================
-Received Prepare
-Caller must complete domain reload
-Begin MonoManager ReloadAssembly
-Symbol file LoadedFromMemory is not a mono symbol file
-- Loaded All Assemblies, in  0.673 seconds
-Native extension for WindowsStandalone target not found
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  1.388 seconds
-Domain Reload Profiling: 2057ms
-	BeginReloadAssembly (138ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (4ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (36ms)
-	RebuildCommonClasses (29ms)
-	RebuildNativeTypeToScriptingClass (10ms)
-	initialDomainReloadingComplete (55ms)
-	LoadAllAssembliesAndSetupDomain (438ms)
-		LoadAssemblies (357ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (150ms)
-			TypeCache.Refresh (122ms)
-				TypeCache.ScanAssembly (111ms)
-			ScanForSourceGeneratedMonoScriptInfo (16ms)
-			ResolveRequiredComponents (10ms)
-	FinalizeReload (1389ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (462ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (5ms)
-			SetLoadedEditorAssemblies (3ms)
-			RefreshPlugins (0ms)
-			BeforeProcessingInitializeOnLoad (78ms)
-			ProcessInitializeOnLoadAttributes (228ms)
-			ProcessInitializeOnLoadMethodAttributes (137ms)
-			AfterProcessingInitializeOnLoad (7ms)
-			EditorAssembliesLoaded (4ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (14ms)
-Refreshing native plugins compatible for Editor in 9.59 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 7415 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 31 unused Assets / (321.2 KB). Loaded Objects now: 8073.
-Memory consumption went from 251.5 MB to 251.2 MB.
-Total: 4.754700 ms (FindLiveObjects: 0.485800 ms CreateObjectMapping: 0.284100 ms MarkObjects: 3.847600 ms  DeleteObjects: 0.135900 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:scripting/monoscript/fileName/NetworkTransport.cs: 02aa7363c66830bf60e6de875ba306e2 -> 
-  custom:scripting/monoscript/fileName/SceneEventData.cs: da390a83a67886593e104db14fd81a3f -> 
-  custom:scripting/monoscript/fileName/ByteBool.cs: fa079abe851cce7291e90b6cea590e4d -> 
-  custom:scripting/monoscript/fileName/INetworkMessage.cs: dcf3bb31758f8bf5812efb417901a058 -> 
-  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
-  custom:scripting/monoscript/fileName/ISceneManagerHandler.cs: e6f8786ee1c80c18570f6fc1ff21bd77 -> 
-  custom:scripting/monoscript/fileName/NotListeningException.cs: 3f7b3b1b4f5852c3c04fe77018e507fb -> 
-  custom:scripting/monoscript/fileName/NetworkBatchHeader.cs: debb07d5699d1363972b294af6561902 -> 
-  custom:scripting/monoscript/fileName/FastBufferReader.cs: 8513d847dd12fa467b200788844968e5 -> 
-  custom:scripting/monoscript/fileName/FastBufferWriter.cs: 1e26245c7ba0fa0a11e67804d1702dba -> 
-  custom:scripting/monoscript/fileName/NetworkList.cs: 0cdf409b5aa8d4c25876d72b5c6a3b60 -> 
-  custom:scripting/monoscript/fileName/DeferredMessageManager.cs: 4516c26bdcc9ea987f6db224d021e5d8 -> 
-  custom:scripting/monoscript/fileName/RealTimeProvider.cs: 0d7bc7c1138c242d43d9d40fc8b929e1 -> 
-  custom:scripting/monoscript/fileName/NetworkConfig.cs: 91cc5011ef219705a541c0073b8f06e7 -> 
-  custom:scripting/monoscript/fileName/NetworkMessageHeader.cs: 139a2c2e283b9642c4cd453ba9555eba -> 
-  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
-  custom:scripting/monoscript/fileName/BitWriter.cs: 36912492eb02c955a69572a18c02e40d -> 
-  custom:scripting/monoscript/fileName/ProxyRpcTargetGroup.cs: 72cd9160d52dfceb0b7ec23377ef92bc -> 
-  custom:scripting/monoscript/fileName/NetworkLog.cs: a563f3c16454f145f9a41ef0dd93ed59 -> 
-  custom:scripting/monoscript/fileName/NetworkConfigurationException.cs: 56f557a94ae37464ac8b938ebbac45d7 -> 
-  custom:scripting/monoscript/fileName/NetworkConnectionManager.cs: 74cc18901f71a01bb24f11e3f01fb140 -> 
-  custom:scripting/precompiled-assembly-types:Unity.Services.QoS: 86702c071d1c69623f6b96c11ece9db8 -> 7ce4473270bdd716cbeec22a50d650f2
-  custom:scripting/monoscript/fileName/NetworkBehaviourEditor.cs: a05e29a9f9fbb9542dd690d3dbb5c1f5 -> 
-  custom:scripting/monoscript/fileName/NetworkVariable.cs: 90647cc400823b41df847a6cbfc29026 -> 
-  custom:scripting/precompiled-assembly-types:Unity.Netcode.Editor.CodeGen: 16402e42fef53f65acb926ec2f6783cf -> 
-  custom:scripting/monoscript/fileName/NetworkManagerEditor.cs: 2c598c1edd8d7202c54c788bca75189c -> 
-  custom:scripting/monoscript/fileName/NetworkVariableSerialization.cs: 3a17dbf5d16a2bf4fdee35deb7cf8ec5 -> 
-  custom:scripting/monoscript/fileName/ClientsAndHostRpcTarget.cs: 2d10680671868aecbbb1f0a41e2025dd -> 
-  custom:scripting/monoscript/fileName/NetworkMetricsManager.cs: b88c76262c9baa2b48f2df647e570a64 -> 
-  custom:scripting/monoscript/fileName/NetworkBehaviourILPP.cs: 314e1be425ddbea30b94313dbcbc1e7c -> 
-  custom:scripting/monoscript/fileName/SceneEventProgress.cs: 49c6adb8ee9cc0924ec05eba76f89442 -> 
-  custom:scripting/monoscript/fileName/ClientConnectedMessage.cs: fd29ffe92ecda60ed3a2ef96fb424fb6 -> 
-  custom:scripting/monoscript/fileName/TimeSyncMessage.cs: 986b394bf41fc432571ee2027d55e040 -> 
-  custom:scripting/monoscript/fileName/ProxyMessage.cs: 73bcf6d576829ba5362e77fec768cd43 -> 
-  custom:scripting/monoscript/fileName/INetworkMessageProvider.cs: 855204b84fb829792d6cf395e360d015 -> 
-  custom:scripting/monoscript/fileName/ProfilingHooks.cs: cec47ca6b38dd9fc23d1f3f0a371a8d7 -> 
-  custom:scripting/monoscript/fileName/INetworkMetrics.cs: 741c72a0988b013e8aaeb541b4e1f88b -> 
-  custom:scripting/precompiled-assembly-types:Unity.RenderPipelines.Core.Editor: f8b9e3fef16c09c01224efee95c97765 -> 4d8a0bec6334ef40b880f81c7fd31b56
-  custom:scripting/precompiled-assembly-types:Unity.Netcode.Runtime: 508b4246baf767fc08ee2ce6f142948d -> 
-  custom:scripting/monoscript/fileName/NamedMessage.cs: 061ac80dde43c0b6a5c6ed7d6ac9d05a -> 
-  custom:scripting/monoscript/fileName/NetworkPrefabProcessor.cs: 6fb1018d96ed46c37bea2034d51b936c -> 
-  custom:scripting/monoscript/fileName/NetcodeSettingsProvider.cs: 9f864a8099b157e12c4bd0b707a7831d -> 
-  custom:scripting/monoscript/fileName/PendingClient.cs: cf90b1fe3604e2a7dbb24acba05d40b2 -> 
-  custom:scripting/monoscript/fileName/AnticipatedNetworkTransformEditor.cs: d7af90baa9d599f42b0d949892330194 -> 
-  custom:scripting/monoscript/fileName/IRealTimeProvider.cs: fbda76c826b5d1625e9f8d35e0425830 -> 
-  custom:scripting/monoscript/fileName/NetworkTransformMessage.cs: b3cc44156ec36065cd1bfe7fcfbfd4ab -> 
-  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
-  custom:scripting/monoscript/fileName/RpcTargetGroup.cs: 371a1e5c3c5f50c180756f1b0ccd97f8 -> 
-  custom:scripting/monoscript/fileName/NetworkMetricsContext.cs: a6b40bde08ae3073ac47bf4ac43df2bf -> 
-  custom:scripting/monoscript/fileName/NetworkManager.cs: dc86db8fd97ad906d4d587f98282523b -> 
-  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
-  custom:scripting/monoscript/fileName/NetworkBehaviour.cs: 470d8ee3c57ebbf75925f970fa900036 -> 
-  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
-  custom:scripting/monoscript/fileName/CreateObjectMessage.cs: 48f548aa2583d46ddca4f0d5b8ec00bc -> 
-  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
-  custom:scripting/monoscript/fileName/PostProcessorAssemblyResolver.cs: 52fdfad72e90bce76f7f726a4de310b8 -> 
-  custom:scripting/monoscript/fileName/XXHash.cs: b85afc5d6d5dd2bcc7be4d1cd9d4001c -> 
-  custom:scripting/monoscript/fileName/NetworkAnimator.cs: d529df6c783f4e5d8bd2b49777fa2b70 -> 
-  custom:scripting/monoscript/fileName/NetworkManagerSession.cs: 392820130f07ea048ea7468daa1bdb40 -> 
-  custom:scripting/monoscript/fileName/NetworkVariableBase.cs: fb39f12f8858651b6be25eb419415f67 -> 
-  custom:scripting/monoscript/fileName/NetworkSpawnManager.cs: 9fee0c0becfe634a396c61e013f6016e -> 
-  custom:scripting/monoscript/fileName/NetworkTimeSystem.cs: 8a36224f4e5af72de8861bc20a662d8d -> 
-  custom:scripting/monoscript/fileName/NetworkObjectEditor.cs: b161d957a620104e1330197b177739ca -> 
-  custom:scripting/monoscript/fileName/NetworkUpdateLoop.cs: cc7062e7e6ac8a5a1206aca7dcdb7390 -> 
-  custom:scripting/monoscript/fileName/NetworkPrefabs.cs: bfa337434e2a01edeaa8bb75f2aa274d -> 
-  custom:scripting/monoscript/fileName/NetworkDeltaPosition.cs: d0e208809001a67de8980e21044d4912 -> 
-  custom:scripting/monoscript/fileName/ByteUtility.cs: 139878367860a1da7de1331b53a6120c -> 
-  custom:scripting/monoscript/fileName/VisibilityChangeException.cs: 0271e1394f438dff28e3ebcdf75e74aa -> 
-  custom:scripting/monoscript/fileName/HiddenScriptEditor.cs: e928d67789d50b895e87f77064dc3177 -> 
-  custom:scripting/precompiled-assembly-types:Unity.Collections: 76cc8403406f9ae06d71eb1e1e32d304 -> 85c6e945f1c27c740879cb0169d13af5
-  custom:scripting/monoscript/fileName/CodeGenHelpers.cs: e3d8869d3146a88f879599439ae62797 -> 
-  custom:scripting/monoscript/fileName/NetworkPrefabsEditor.cs: f4e95db7326d1b249ebe7a636cdc5947 -> 
-  custom:scripting/monoscript/fileName/BufferedLinearInterpolator.cs: 43b43538502e321934de3cab9e663a70 -> 
-  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:scripting/monoscript/fileName/MessageMetadata.cs: daa480dc4a17735fa59bb7753388c88b -> 
-  custom:scripting/monoscript/fileName/RpcTarget.cs: 447ef11bd995dac69ad5dd63fe34bbd3 -> 
-  custom:scripting/monoscript/fileName/ForceNetworkSerializeByMemcpy.cs: 90647cc400823b41df847a6cbfc29026 -> 
-  custom:scripting/monoscript/fileName/ProxyRpcTarget.cs: 2a52866f11ec283de99c4729578f3152 -> 
-  custom:scripting/monoscript/fileName/IGroupRpcTarget.cs: 113d2db1730b4117960702559855cbeb -> 
-  custom:scripting/precompiled-assembly-types:Unity.Netcode.Editor.PackageChecker: bae848875a35fe96f09fcc9f4e534600 -> 
-  custom:scripting/monoscript/fileName/NetworkBehaviourUpdater.cs: 1d6a04b0c9830845c8dffcd0d7dc518b -> 
-  custom:scripting/monoscript/fileName/NetworkObject.cs: c0ee3651b3dd6fe1d13f1139bcf71861 -> 
-  custom:scripting/monoscript/fileName/BitCounter.cs: 548f751b1625798af97aad19d8dc1023 -> 
-  custom:scripting/monoscript/fileName/NetworkTickSystem.cs: c303f1a7c88c965a36e83d6097d6804b -> 
-  custom:scripting/monoscript/fileName/ConnectionRequestMessage.cs: e11d6d3527440624515f05f3967e0f75 -> 
-  custom:scripting/monoscript/fileName/NetworkBehaviourReference.cs: e857ea89c7cb42d42460461ea5d76006 -> 
-  custom:scripting/monoscript/fileName/NetworkClient.cs: fb29c40ba2505e699f65ff4654af4d54 -> 
-  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:scripting/precompiled-assembly-types:Assembly-CSharp-Editor: d3db60ebf380005b8c3a62e54c96075b -> aca7125a3389c5f4127a11b74e5e93cb
-  custom:scripting/monoscript/fileName/HalfVector4.cs: 203e830c874ce5d56d1d4c556d650cd4 -> 
-  custom:scripting/monoscript/fileName/IIndividualRpcTarget.cs: e9b72f7552770aa714c96813d0c6188c -> 
-  custom:scripting/monoscript/fileName/NetworkTransformEditor.cs: 933db28a74cc8127efd0db778ba31cad -> 
-  custom:scripting/monoscript/fileName/NetworkObjectReference.cs: 8743e46bf8664162060711a7e5801101 -> 
-  custom:scripting/monoscript/fileName/SecretsLoaderHelper.cs: e9a3b6d7c1263e6b6cab0df3270e0be3 -> 
-  custom:scripting/monoscript/fileName/AnticipatedNetworkVariable.cs: 0cdf409b5aa8d4c25876d72b5c6a3b60 -> 
-  custom:scripting/precompiled-assembly-types:Assembly-CSharp: bb79cab2e17050b2137601a1a5c0c861 -> 20cdaaa988618e7c32f4baf96f88c255
-  custom:scripting/monoscript/fileName/RuntimeAccessModifiersILPP.cs: 710f2fa6999a5d5d2566d32f7c5739b6 -> 
-  custom:scripting/precompiled-assembly-types:Unity.Services.Multiplayer: 9f3dfe94501172beea7d93621eb48d56 -> 029095deb466668b3c4bcfbc56b79b49
-  custom:scripting/monoscript/fileName/BitReader.cs: 49bc3d481da470043a8945e240557501 -> 
-  custom:scripting/monoscript/fileName/CollectionSerializationUtility.cs: ee8e806783e1ad9f31f4b2415307d042 -> 
-  custom:scripting/monoscript/fileName/BufferSerializerReader.cs: dd45efd60602155bcb553ee156111be9 -> 
-  custom:scripting/monoscript/fileName/NetworkRigidbody.cs: 95039632bde9a68d043daff839ccf980 -> 
-  custom:scripting/monoscript/fileName/NetworkObjectRefreshTool.cs: f08a5a5ce9410befed12c880e7a11d4b -> 
-  custom:scripting/monoscript/fileName/Arithmetic.cs: a7b7c17b1cd9c05bbbdf34bcc4089d90 -> 
-  custom:scripting/monoscript/fileName/ConnectionApprovedMessage.cs: ed3d79551502ea547a6907f318a331a9 -> 
-  custom:scripting/monoscript/fileName/NetworkPrefabsList.cs: 32a5456a7c28b58eb9408da8a93ef18f -> 
-  custom:scripting/monoscript/fileName/NetworkTime.cs: d0016190071180cb19c72d61d3207cfc -> 
-  custom:scripting/monoscript/fileName/NotMeRpcTarget.cs: 6df16052ff0381b146cb5811982e2867 -> 
-  custom:scripting/monoscript/fileName/UnityTransport.cs: d10982aa913af4f7c2573ed406401ad2 -> 
-  custom:scripting/monoscript/fileName/SceneEventMessage.cs: a54ca612fe559926a56356c5834e34a1 -> 
-  custom:scripting/monoscript/fileName/UnnamedMessage.cs: c398b7d7cb47e9d74c47301c7552078d -> 
-  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
-  custom:scripting/monoscript/fileName/NullNetworkMetrics.cs: 470cdbef1e1173c806470b2cf2f35b2f -> 
-  custom:scripting/monoscript/fileName/UIntFloat.cs: b9360ee3546eed56cac78378c3c55a02 -> e4da6bf26e679f45139434633e241b81
-  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
-  custom:scripting/monoscript/fileName/NetworkVariableDeltaMessage.cs: 001e7d6f7ca3478ada2109862aa4c07b -> 
-  custom:scripting/monoscript/fileName/QuaternionCompressor.cs: 4a0797597600d5c1e3b3cea2e469befc -> 
-  custom:scripting/monoscript/fileName/NetworkRigidbody2D.cs: 99601db3013c9f01627c572e6735e1bb -> 
-  custom:scripting/monoscript/fileName/NetworkManagerHooks.cs: 8945a80465ac4eac42db4a904b158b67 -> 
-  custom:scripting/precompiled-assembly-types:Unity.Netcode.Editor: 9d44292b90eb337f146aebe5651e704d -> 
-  custom:scripting/monoscript/fileName/AnticipationCounterSync.cs: 7c1b2d64021f0d424eebc7a96418006b -> 
-  custom:scripting/monoscript/fileName/LocalSendRpcTarget.cs: 429504b4e69108959a3e781c1932ade7 -> 
-  custom:scripting/monoscript/fileName/NetworkPrefab.cs: 8c18350563dca0564346732dd42dddda -> 
-  custom:scripting/monoscript/fileName/ClientDisconnectedMessage.cs: 2109d617e6dd343d9c57abe284cba210 -> 
-  custom:scripting/monoscript/fileName/ParentSyncMessage.cs: 2ce8261636bc853f2b92e8e50083aa6f -> 
-  custom:scripting/monoscript/fileName/PostProcessorReflectionImporterProvider.cs: aec8203d830f7edb79d4140ee801944f -> 
-  custom:CustomObjectIndexerAttribute: 72b91833f83ae208fae7752999fa3104 -> 
-  custom:scripting/monoscript/fileName/EveryoneRpcTarget.cs: 346227879f3026e990d4258dd306751d -> 
-  custom:scripting/monoscript/fileName/BatchedReceiveQueue.cs: c6ee3f7d9eb51ca496b00c554cde523d -> 
-  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
-  custom:scripting/monoscript/fileName/ServerRpcTarget.cs: 80cf778803d270e803a2f6671539fd4f -> 
-  custom:scripting/monoscript/fileName/DefaultMessageSender.cs: c64ad98bb8c1f9b0a83db1b6d1e8e1fc -> 
-  custom:scripting/precompiled-assembly-types:Unity.RenderPipelines.Universal.Runtime: 984cb37eaf8ffdecfee1aab406074cce -> 7f9cb964615ea12b1ce377d517930894
-  custom:scripting/monoscript/fileName/NetworkTransform.cs: c769443106a56d82bfc75553f1cbcde1 -> 
-  custom:scripting/monoscript/fileName/OwnerRpcTarget.cs: 1e6402f9ea5ab677665d82d0ab175f31 -> 
-  custom:scripting/monoscript/fileName/NetcodeForGameObjectsProjectSettings.cs: 85a8a381728f00963dcc3a11b813cf91 -> 
-  custom:scripting/monoscript/fileName/NotServerRpcTarget.cs: 1bb0c2ed27d11a7a2c72a08f681c33c5 -> 
-  custom:scripting/monoscript/fileName/NetworkMessageManager.cs: a6627fe7f5b963efa577471b5bd0529e -> 
-  custom:scripting/monoscript/fileName/DisconnectReasonMessage.cs: 8dc28c089afa7a92671d3399506a209b -> 
-  custom:scripting/monoscript/fileName/ILPPMessageProvider.cs: b7d7beb99225402ea4614285f5c112d2 -> 
-  custom:scripting/monoscript/fileName/BatchedSendQueue.cs: 3cf9ab588444af87b39254394c6fdf73 -> 
-  custom:scripting/monoscript/fileName/IDeferredNetworkMessageManager.cs: 6ca6ce9b7cd936c1e2ae9670e4a26257 -> 
-  custom:scripting/monoscript/fileName/SpawnStateException.cs: d1fd3409f01fcb9be2d92f83c533701b -> 
-  custom:scripting/monoscript/fileName/NetworkContext.cs: 33aca22b6aaa264afdb95b0f787ec6eb -> 
-  custom:scripting/monoscript/fileName/CustomMessageManager.cs: 4ed046a118960409ed5f873d7e1c2e1b -> 
-  custom:scripting/monoscript/fileName/INetworkSerializableILPP.cs: dac3026a3ef1bf8b897646aee1b236ff -> 
-  custom:scripting/monoscript/fileName/GameObjectsNetcodeNetworkHandler.cs: a7d8984695a3b17211eddf7363898487 -> 
-  custom:scripting/monoscript/fileName/BytePacker.cs: 1f03268f301c1074858245210473c9e6 -> 
-  custom:scripting/monoscript/fileName/BufferSerializerWriter.cs: 2135e5db35b5dcf9ddaf677d1376666c -> 
-  custom:scripting/monoscript/fileName/NetcodeForGameObjectsSettings.cs: c0fb31a1cceb2a21dfeb25ce22eb4519 -> 
-  custom:scripting/monoscript/fileName/ChangeOwnershipMessage.cs: e9a065956b97e56545e7ce90157bf718 -> 
-  custom:scripting/monoscript/fileName/NotServerException.cs: e7549090787893621f5b712cd26a7ce7 -> 
-  custom:scripting/monoscript/fileName/INetworkSerializeByMemcpy.cs: 02e3a255a0b7c13ccb9c8c4908f3fbe4 -> 
-  custom:scripting/monoscript/fileName/INetworkMessageSender.cs: 52a02c5c5c403cb34cf0b225c71180cc -> 
-  custom:scripting/monoscript/fileName/RpcAttributes.cs: 65979e79024122bd4ee298126aadffcf -> 
-  custom:scripting/monoscript/fileName/RpcParams.cs: d0fc470c30fa433814186ee004593c45 -> 
-  custom:scripting/monoscript/fileName/NetworkConstants.cs: c6aed9d6dda697ae574c3b8aa7685e58 -> 
-  custom:scripting/monoscript/fileName/NetworkManagerHelper.cs: 78ef2af65b64b9c7486a0908bdddfa87 -> 
-  custom:scripting/monoscript/fileName/GenerateSerializationForGenericParameterAttribute.cs: c089dbab34a4d61f957719358d4f42cd -> 
-  custom:scripting/monoscript/fileName/ByteUnpacker.cs: 904cd14b3f30b92353a7743b06ced28a -> 
-  custom:scripting/monoscript/fileName/INetworkMessageILPP.cs: 6b6f5e9624f5a339c239e9ecbec8dd47 -> 
-  custom:scripting/monoscript/fileName/RpcMessages.cs: 37f8a08ac1ae7d67dafcfd0abcac86b5 -> 
-  custom:scripting/monoscript/fileName/PostProcessorReflectionImporter.cs: 515038af6ae3bfe26acd479f4bb2a0b4 -> 
-  custom:scripting/monoscript/fileName/AnticipationSystem.cs: 2255be05ba616febbd2da1260953a836 -> 
-  custom:scripting/monoscript/fileName/DirectSendRpcTarget.cs: 185935914d4a4d7c5b1a5cf9baec4cb9 -> 
-  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
-  custom:scripting/monoscript/fileName/AnticipatedNetworkTransform.cs: 83533617fd5805bc43548fc1e96c09b5 -> 
-  custom:scripting/precompiled-assembly-types:Unity.Netcode.Components: d084cccfa48ada23ded72de83e2cfe1f -> 
-  custom:scripting/monoscript/fileName/NotOwnerRpcTarget.cs: 3e4ddc40ccccb33581cde85ea60da5da -> 
-  custom:scripting/monoscript/fileName/BaseRpcTarget.cs: 8e8647cce94e73ffcc7dd36c624391ce -> 
-  custom:scripting/monoscript/fileName/DestroyObjectMessage.cs: 15a670d028872294a71fb552cc121054 -> 
-  custom:scripting/monoscript/fileName/BufferSerializer.cs: 90647cc400823b41df847a6cbfc29026 -> 
-  custom:scripting/monoscript/fileName/ComponentFactory.cs: 14bb3cb9c435887d692ae3506125ec6b -> 
-  custom:scripting/monoscript/fileName/InvalidParentException.cs: 993f25198a317e590068e96e262f6354 -> 
-  custom:scripting/precompiled-assembly-types:Unity.Networking.Transport: 44505eddacb648748f2d9a8eeee24873 -> 10bd35d1643566e5b1734f891398df68
-  custom:scripting/monoscript/fileName/IReaderWriter.cs: e423429d8b3776a14f7b467db3885d63 -> 
-  custom:scripting/monoscript/fileName/HalfVector3.cs: ac9bc2d1b8640d4ccb0d1df94db69e52 -> 
-  custom:scripting/monoscript/fileName/ReleasedNetworkId.cs: 5c69d1641d908cf6b6e3b619d8fba892 -> 
-  custom:scripting/monoscript/fileName/GenerateSerializationForTypeAttribute.cs: 48c7023597b4c6f3b6eafa279b9d2d23 -> 
-  custom:scripting/monoscript/fileName/MetricHooks.cs: 3cbfdf603d903a15295cd064934d5e39 -> 
-  custom:scripting/monoscript/fileName/DefaultSceneManagerHandler.cs: c6c30a91b1e5a3b7e54576c3b8581893 -> 
-  custom:scripting/monoscript/fileName/ResizableBitVector.cs: 6798b8701ab83956e0a223e098b2356b -> 
-  custom:scripting/monoscript/fileName/INetworkSerializable.cs: a80c6eca2e427ab3a50ca08dcab3a083 -> 
-  custom:scripting/monoscript/fileName/INetworkHooks.cs: b0f6a9717ad435057a76d13a57d82e98 -> 
-  custom:scripting/monoscript/fileName/NetworkPrefabHandler.cs: ee3fff20f3eb3d51a2c4e3ea26c293d8 -> 
-  custom:scripting/monoscript/fileName/NetworkSceneManager.cs: 96490bda45279c0b3ec3f368d1dd6f07 -> 
-  custom:scripting/monoscript/fileName/ServerLogMessage.cs: c93ff6a1699a1762d066f036a4ce6711 -> 
+Received Import Request.
+  Time since last request: 21.058551 seconds.
+  path: Packages/com.unity.searcher/Editor/Resources/FlatSkin/Font/Roboto-MediumItalic.ttf
+  artifactKey: Guid(d93c1bc57fdf1ac4dad1bf04fac05464) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.unity.searcher/Editor/Resources/FlatSkin/Font/Roboto-MediumItalic.ttf using Guid(d93c1bc57fdf1ac4dad1bf04fac05464) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '93e1af2b8de7e61d5ad4c14824e27daf') in 0.266873 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 24
+========================================================================
+Received Import Request.
+  Time since last request: 0.250646 seconds.
+  path: Packages/com.unity.searcher/Editor/Resources/FlatSkin/Font/Roboto-BlackItalic.ttf
+  artifactKey: Guid(f95147a9bab9fe649b8070170fa7ebd2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.unity.searcher/Editor/Resources/FlatSkin/Font/Roboto-BlackItalic.ttf using Guid(f95147a9bab9fe649b8070170fa7ebd2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '7b6076e813a2d23dd45dc8d43e28efbf') in 0.012730 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Import Request.
+  Time since last request: 0.024125 seconds.
+  path: Packages/com.unity.searcher/Editor/Resources/FlatSkin/Font/Roboto-BoldItalic.ttf
+  artifactKey: Guid(dfb97a9307a577a41bcacba34b9a7e32) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.unity.searcher/Editor/Resources/FlatSkin/Font/Roboto-BoldItalic.ttf using Guid(dfb97a9307a577a41bcacba34b9a7e32) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'b2db1633e7c3f8eda6388e7c058c4246') in 0.017471 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Import Request.
+  Time since last request: 0.025450 seconds.
+  path: Packages/com.unity.searcher/Editor/Resources/FlatSkin/Font/Roboto-Light.ttf
+  artifactKey: Guid(2a29e27936eb547458f646f71125b264) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.unity.searcher/Editor/Resources/FlatSkin/Font/Roboto-Light.ttf using Guid(2a29e27936eb547458f646f71125b264) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'd0a29733b762bf8ae91c7b1a8f48f452') in 0.016727 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Import Request.
+  Time since last request: 0.025363 seconds.
+  path: Packages/com.unity.searcher/Editor/Resources/FlatSkin/Font/Roboto-Medium.ttf
+  artifactKey: Guid(a51a3aebb43ac044989270407476b208) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.unity.searcher/Editor/Resources/FlatSkin/Font/Roboto-Medium.ttf using Guid(a51a3aebb43ac044989270407476b208) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '83860c410ffe0b4e92908671e7680e3b') in 0.012903 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Import Request.
+  Time since last request: 0.367485 seconds.
+  path: Packages/com.unity.searcher/Editor/Resources/FlatSkin/Font/Roboto-Regular.ttf
+  artifactKey: Guid(30dc370b164eefc43b95744fc796dad0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.unity.searcher/Editor/Resources/FlatSkin/Font/Roboto-Regular.ttf using Guid(30dc370b164eefc43b95744fc796dad0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '40182bd15c6538b4816763451da34d70') in 0.012826 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Import Request.
+  Time since last request: 0.052191 seconds.
+  path: Packages/com.unity.render-pipelines.universal/Shaders/Decal.shadergraph
+  artifactKey: Guid(9b4e681081e2b4c469111bb649e2f7ee) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.unity.render-pipelines.universal/Shaders/Decal.shadergraph using Guid(9b4e681081e2b4c469111bb649e2f7ee) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'f37a43e92c9019a369421a9be3cd3dac') in 0.011326 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.979462 seconds.
+  path: Packages/com.unity.render-pipelines.universal/Shaders/AutodeskInteractive/AutodeskInteractiveMasked.shadergraph
+  artifactKey: Guid(80aa867ac363ac043847b06ad71604cd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.unity.render-pipelines.universal/Shaders/AutodeskInteractive/AutodeskInteractiveMasked.shadergraph using Guid(80aa867ac363ac043847b06ad71604cd) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '2783c892775e4485c52f03eb2fdfb32e') in 1.722108 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+TcpMessagingSession - receive error: operation aborted. errorcode: 995, details: La operación de E/S se anuló por una salida de subproceso o por una solicitud de aplicación.
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

@@ -116,8 +116,8 @@
     <Compile Include="Library\PackageCache\com.unity.render-pipelines.core@14.0.12\Runtime\Lighting\ProbeVolume\ProbeBrickPool.cs" />
     <Compile Include="Library\PackageCache\com.unity.render-pipelines.core@14.0.12\Runtime\RenderGraph\RenderGraphPass.cs" />
     <Compile Include="Library\PackageCache\com.unity.render-pipelines.core@14.0.12\Runtime\RenderPipeline\IVolumetricCloud.cs" />
-    <Compile Include="Library\PackageCache\com.unity.render-pipelines.core@14.0.12\Runtime\Lighting\ProbeVolume\ProbeReferenceVolumeProfile.cs" />
     <Compile Include="Library\PackageCache\com.unity.render-pipelines.core@14.0.12\Runtime\Debugging\Prefabs\Scripts\DebugUIHandlerFoldout.cs" />
+    <Compile Include="Library\PackageCache\com.unity.render-pipelines.core@14.0.12\Runtime\Lighting\ProbeVolume\ProbeReferenceVolumeProfile.cs" />
     <Compile Include="Library\PackageCache\com.unity.render-pipelines.core@14.0.12\Runtime\Textures\Texture2DAtlasDynamic.cs" />
     <Compile Include="Library\PackageCache\com.unity.render-pipelines.core@14.0.12\Runtime\Utilities\ColorUtils.cs" />
     <Compile Include="Library\PackageCache\com.unity.render-pipelines.core@14.0.12\Runtime\Volume\VolumeDebugData.cs" />

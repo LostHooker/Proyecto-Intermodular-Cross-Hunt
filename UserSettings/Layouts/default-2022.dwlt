@@ -19,7 +19,7 @@ MonoBehaviour:
     width: 1920
     height: 989
   m_ShowMode: 4
-  m_Title: Hierarchy
+  m_Title: Scene
   m_RootView: {fileID: 2}
   m_MinSize: {x: 875, y: 300}
   m_MaxSize: {x: 10000, y: 10000}
@@ -439,9 +439,9 @@ MonoBehaviour:
   m_SceneHierarchy:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
-      m_SelectedIDs: 88c3ffff
-      m_LastClickedID: 0
-      m_ExpandedIDs: 48e6ffffc8ebffff
+      m_SelectedIDs: 58fdfdff
+      m_LastClickedID: -131752
+      m_ExpandedIDs: 62fdfdff
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -848,9 +848,9 @@ MonoBehaviour:
   m_PlayAudio: 0
   m_AudioPlay: 0
   m_Position:
-    m_Target: {x: 3.2125413, y: 3.909241, z: -5.9271126}
+    m_Target: {x: 0.81340593, y: 3.430685, z: -10.118276}
     speed: 2
-    m_Value: {x: 3.2125413, y: 3.909241, z: -5.9271126}
+    m_Value: {x: 0.81340593, y: 3.430685, z: -10.118276}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -896,13 +896,13 @@ MonoBehaviour:
     m_GridAxis: 1
     m_gridOpacity: 0.5
   m_Rotation:
-    m_Target: {x: 0.19502403, y: -0.39437914, z: 0.08605013, w: 0.89389575}
+    m_Target: {x: -0.21546373, y: 0.20706874, z: -0.046800785, w: -0.9531768}
     speed: 2
-    m_Value: {x: 0.19502175, y: -0.39437452, z: 0.086049125, w: 0.8938853}
+    m_Value: {x: -0.21960244, y: 0.20970769, z: -0.0483903, w: -0.95155454}
   m_Size:
-    m_Target: 1.2247449
+    m_Target: 0.8660254
     speed: 2
-    m_Value: 1.2247449
+    m_Value: 0.86602604
   m_Ortho:
     m_Target: 0
     speed: 2
@@ -1073,7 +1073,7 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 1
     m_Folders:
-    - Assets/Scenes
+    - Assets
     m_Globs: []
     m_OriginalText: 
     m_ImportLogFlags: 0
@@ -1081,16 +1081,16 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 64
   m_LastFolders:
-  - Assets/Scenes
+  - Assets
   m_LastFoldersGridSize: -1
-  m_LastProjectPath: C:\Users\jlostaoind\Cross-Hunt
+  m_LastProjectPath: C:\Users\jlostaoind\CROSS-HUNT\Proyecto-Intermodular-Cross-Hunt
   m_LockTracker:
     m_IsLocked: 0
   m_FolderTreeState:
-    scrollPos: {x: 0, y: 0}
-    m_SelectedIDs: 587f0000
-    m_LastClickedID: 32600
-    m_ExpandedIDs: 00000000de7d000000ca9a3b
+    scrollPos: {x: 0, y: 111}
+    m_SelectedIDs: 1e060000
+    m_LastClickedID: 1566
+    m_ExpandedIDs: 000000001e060000c60600001e08000000ca9a3bffffff7f
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1118,7 +1118,7 @@ MonoBehaviour:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs: 
     m_LastClickedID: 0
-    m_ExpandedIDs: 00000000de7d0000
+    m_ExpandedIDs: 
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1146,7 +1146,7 @@ MonoBehaviour:
     m_SelectedInstanceIDs: 
     m_LastClickedInstanceID: 0
     m_HadKeyboardFocusLastEvent: 1
-    m_ExpandedInstanceIDs: c6230000ec6900000e6b00001a6b0000108000004e7000005472000028800000ba720000806f000000000000e07102000eb20100a4ae0000c4830000c8ef0000
+    m_ExpandedInstanceIDs: c6230000ec6900000e6b00001a6b0000108000004e7000005472000028800000ba720000806f0000e07102000eb20100a4ae0000c4830000c8ef000000000000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
